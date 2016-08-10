@@ -25,6 +25,13 @@ Note: for the clone to work, you will need access to the ToolTwist configuration
         (start a new terminal)
         $ ./6.load-data
 
+
+### Update your hosts file
+
+Run `sudo vi /etc/hosts` (or use your editor of choice) and add the following line to the end of the file:
+
+    127.0.0.1	crowdhound-examples
+
 ### Fire up the examples server.
 
 At this time it is best to fire up a separate Terminal, preferably with a different color.
@@ -32,6 +39,7 @@ At this time it is best to fire up a separate Terminal, preferably with a differ
     $ cd /Development/projects/crowdhound-examples/crowdhound-examples
     $ ./example-server
 
-Check the server is running by opening your browser at http://localhost:8080/tutorials/4.5-mixed-content.html. If you have any problems, open the Javascript console.
+Check the server is running by opening your browser at <http://localhost:8080/tutorials/4.5-mixed-content.html>. You should see a full blog about Jetpacks. If you see any problems, open the Javascript console.
 
+_Next: [[Chapter 3 - Introduction to Crowdhound]]_  
 
