@@ -3,4 +3,4 @@
 ## About Templates
 
 
-__Next: [[Chapter 4 - Adding a Comments Section to a Page]]__  
+___Next: [[Chapter 5 - Adding a Comments Section to a Page]]___  
