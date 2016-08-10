@@ -13,6 +13,18 @@ You will need to have these directories: `~/Configs`, `~/Configs-special` and `/
         $ mkdir -p ~/Configs; mkdir -p ~/Configs-special
         $ sudo mkdir -p /Development; sudo chown `whoami` /Development
 
+1. Check ttutil is installed
+  Run the command `ttutil-hello`. If it does not exist, you will need to install the ToolTwist utilities.
+
+        $ cd /Development
+        $ git clone http://admin@configs.tooltwist.com/r/ttutil.git
+
+  Then add this to ~/.bash_rc:
+
+        PATH=$PATH:/Development/ttutil
+
+  Open a new tab in Terminal and try `ttutil-hello` again.
+
 1. Download crowdhound-examples configuration.
 
         $ cd ~/Configs
