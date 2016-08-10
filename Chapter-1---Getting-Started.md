@@ -15,10 +15,12 @@ You will need to have these directories: `~/Configs`, `~/Configs-special` and `/
 
 1. Download crowdhound-examples configuration.
 
-        $ mkdir -p ~/Configs-special
+        $ cd ~/Configs
+        $ git clone http://public@configs.tooltwist.com/r/crowdhound-examples.git
+        [password is 'public']
         $ cd ~/Configs-special
         $ git clone http://public@configs.tooltwist.com/r/special/crowdhound-examples.git
-        (password is 'public')
+        [password is 'public']
         $ cd crowdhound-examples/dev-all
 
   Note: for the clone to work, you will need access to the ToolTwist configuration server. Currently that is only available in the office. You can check you have access to this site by visiting http://configs.tooltwist.com.
