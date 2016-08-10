@@ -29,8 +29,9 @@ Note: for the clone to work, you will need access to the ToolTwist configuration
 
 At this time it is best to fire up a separate Terminal, preferably with a different color.
 
-You should now have a directory /Development/projects/crowdhound-examples
+    $ cd /Development/projects/crowdhound-examples/crowdhound-examples
+    $ ./example-server
 
-
+Check the server is running by opening your browser at http://localhost:8080/tutorials/4.5-mixed-content.html. If you have any problems, open the Javascript console.
 
 
