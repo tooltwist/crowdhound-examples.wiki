@@ -41,5 +41,5 @@ At this time it is best to fire up a separate Terminal, preferably with a differ
 
 Check the server is running by opening your browser at <http://localhost:8080/tutorials/4.5-mixed-content.html>. You should see a full blog about Jetpacks. If you see any problems, open the Javascript console.
 
-_Next: [[Chapter 3 - Introduction to Crowdhound]]_  
+_Next: [[Chapter 3: Getting Started]]_  
 
