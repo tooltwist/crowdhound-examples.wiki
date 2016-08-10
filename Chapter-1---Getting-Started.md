@@ -4,7 +4,7 @@
         CONTAINER ID        IMAGE               COMMAND                  CREATED             STATUS              PORTS                                                    NAMES
         ...
 
-  If you get a message `Cannot connect to the Docker daemon. Is the docker daemon running on this host?` you might need to start ___KiteMatic___, and start a Terminal using _Docker Quickstart Terminal_. If you don't have Kitematic installed, you can get it in Docker Toolbox from [here](https://www.docker.com/products/docker-toolbox).
+  If you get a message `Cannot connect to the Docker daemon. Is the docker daemon running on this host?` you might need to start _KiteMatic_, and start a Terminal using _Docker Quickstart Terminal_. If you don't have Kitematic installed, you can get it in Docker Toolbox from [here](https://www.docker.com/products/docker-toolbox).
 
 
 1. Download crowdhound-examples configuration.
@@ -13,6 +13,8 @@
         $ cd ~/Configs-special
         $ git clone http://admin@configs.tooltwist.com/r/special/crowdhound-examples.git
         $ cd crowdhound-examples/dev-all
+
+  Note: for the clone to work, you will need access to the ToolTwist configuration server. Currently that is only available in the office. You can check you have access to this site by visiting http://configs.tooltwist.com.
 
 1. Download the tutorial examples and source code from Github.
 
