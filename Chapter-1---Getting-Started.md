@@ -4,7 +4,9 @@
         CONTAINER ID        IMAGE               COMMAND                  CREATED             STATUS              PORTS                                                    NAMES
         ...
 
-  If not, Docker Toolbox can be installed from https://www.docker.com/products/docker-toolbox.
+  If you get a message `Cannot connect to the Docker daemon. Is the docker daemon running on this host?` you might need to start KiteMatic, and start a Terminal using `Docker Quickstart Terminal`.
+
+  If you don't have Kitematic installed, you can get it in Docker Toolbox from [here](https://www.docker.com/products/docker-toolbox).
 
 
 1. Download crowdhound-examples configuration.
