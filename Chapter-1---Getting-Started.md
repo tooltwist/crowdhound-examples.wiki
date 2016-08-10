@@ -7,6 +7,12 @@
   If you get a message `Cannot connect to the Docker daemon. Is the docker daemon running on this host?` you might need to start _KiteMatic_, and start a Terminal using _Docker Quickstart Terminal_. If you don't have Kitematic installed, you can get it in Docker Toolbox from [here](https://www.docker.com/products/docker-toolbox).
 
 
+1. Check you have the standard directories on your machine
+You will need to have these directories: `~/Configs`, `~/Configs-special` and `/Development`. If required, you can create these directories with these commands:
+
+        $ mkdir -p ~/Configs; mkdir -p ~/Configs-special
+        $ sudo mkdir -p /Development; sudo chown `whoami` /Development
+
 1. Download crowdhound-examples configuration.
 
         $ mkdir -p ~/Configs-special
