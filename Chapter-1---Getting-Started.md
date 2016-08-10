@@ -27,8 +27,12 @@ You will need to have these directories: `~/Configs`, `~/Configs-special` and `/
   Open a new tab in Terminal and try `ttutil-hello` again.
 
 1. Check node and npm are installed
-If the command `npm` cannot be found, install Node from https://nodejs.org/en/download.
 
+  If the command `npm` cannot be found, install Node from https://nodejs.org/en/download.
+
+  You will also need the `supervisor` command installed.
+
+        $ sudo npm install -g supervisor
 
 1. Download crowdhound-examples configuration.
 
