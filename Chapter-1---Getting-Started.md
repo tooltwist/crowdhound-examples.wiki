@@ -11,7 +11,8 @@
 
         $ mkdir -p ~/Configs-special
         $ cd ~/Configs-special
-        $ git clone http://admin@configs.tooltwist.com/r/special/crowdhound-examples.git
+        $ git clone http://public@configs.tooltwist.com/r/special/crowdhound-examples.git
+        (password is 'public')
         $ cd crowdhound-examples/dev-all
 
   Note: for the clone to work, you will need access to the ToolTwist configuration server. Currently that is only available in the office. You can check you have access to this site by visiting http://configs.tooltwist.com.
