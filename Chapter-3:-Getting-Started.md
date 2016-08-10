@@ -122,4 +122,4 @@ NOTE: Froala requires a license to be added to a website.
 
 NOT YET
 
-___Next: [[Chapter 4 - A bit of theory]]___  
+___Next: [[Chapter 4: A bit of theory]]___  
