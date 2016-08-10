@@ -122,4 +122,4 @@ NOTE: Froala requires a license to be added to a website.
 
 NOT YET
 
-_Next: [[Chapter 4 - Adding a Comments Section to a Page]]  
+__Next: [[Chapter 4 - Adding a Comments Section to a Page]]__  
