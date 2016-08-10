@@ -1,4 +1,4 @@
-### A Responsive Page
+## Initial Responsive Page
 
 <http://localhost:8080/tutorials/1.0.1-newspaper.html>
 
@@ -8,13 +8,13 @@ The source code for this and other examples can be found at `/Development/projec
 
 Take a look at the HTML code to get a basic understanding, so you'll recognise what is _not_ CrowdHound later.
 
-### Initial CrowdHound code
+## Adding CrowdHound code
 
 <http://localhost:8080/tutorials/1.0.1-newspaper.html>
 
 Here we add a simple comments section at the bottom of the previous page.
 
-1. A place to for the comments to be displayed:  
+First we define a place where the comments will be displayed:  
 
 	<!-- This is where the Crowd Hound comments will be placed. -->
 	<div class="row">
@@ -24,7 +24,7 @@ Here we add a simple comments section at the bottom of the previous page.
 		</div>
 	</div>
 
-The code to load the comments is then placed down below the body tag.
+Then we place code to load the comments below the body tag.
 	
 	<!-- Crowdhound-related Javascript -->
 	<script src="http://crowdhound-examples:4521/libs/mustache-2.1.3/mustache.min.js"></script>
@@ -59,6 +59,66 @@ The code to load the comments is then placed down below the body tag.
 
 	</script>
 
-This initializes CrowdHound, then loads a hierarchy of elements preloaded with id 1000, and displays them on the page at the DOM element we created above.
+This code initializes CrowdHound, then loads a hierarchy of elements (preloaded with elementId 1000) and displays them on the page at the DOM element we created above.
 
 We define one or more themes that describe how different element types should be displayed. This is done my defining Mustache templates. We can define our own templates, but in this case we are using default templates provided by CrowdHound itself.
+
+#### About Elements
+
+#### About Templates
+
+
+## Anchors
+
+<http://localhost:8080/tutorials/1.0.2a-anchor.html>
+
+
+## Adding and editing comments
+
+<http://localhost:8080/tutorials/1.0.3-live.html>
+
+You probably noticed - the previous examples did not allow comments to be added. In this example we allow the user to enter simple text comments.
+
+
+## Dynamic Anchors
+
+<http://localhost:8080/tutorials/1.0.2b-dynamic-anchor.html?productId=123>  
+<http://localhost:8080/tutorials/1.0.2b-dynamic-anchor.html?productId=456>  
+
+(Phil - should this come after the live pages?)
+
+
+## Nested Comments
+
+<http://localhost:8080/tutorials/1.0.4-nested.html>
+
+The previous examples allowed comments to be added to the page, but did not allow people to reply to those comments. In this example we allow a full hierarchy of comments, with comments nested under other comments.
+
+
+## HTML
+
+<http://localhost:8080/tutorials/1.0.5-html.html>
+
+In this example we allow comments to be displayed as HTML. Unfortunately they must also be entered as HTML, but we'll fix this later.
+
+
+## Froala
+
+<http://localhost:8080/tutorials/1.0.6-froala.html>
+
+Froala is a great web based HTML editor, that will allow us to add simple HTML editing to the previous example.
+
+NOTE: Froala requires a license to be added to a website.
+
+
+## Markdown
+
+<http://localhost:8080/tutorials/1.0.7-markdown.html>
+
+[Markdown](https://en.wikipedia.org/wiki/Markdown) is a simple notation used to quickly create documentation. For example Github uses it when you create a wiki page. The syntax is explained at [Wikipedia](https://en.wikipedia.org/wiki/Markdown) and also [here](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
+
+
+## Ckedit
+
+NOT YET
+
