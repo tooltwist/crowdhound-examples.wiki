@@ -1,3 +1,6 @@
+In the previous chapter we added a simple comments section to a page, but the functionality limited to displaying simple text in a flat list, using a pre-defined elementId in the database. In this section we add functionality one step at a time to make a properly functioning comments section.
+
+
 ## Anchors
 
 <http://localhost:8080/tutorials/1.0.2a-anchor.html>
