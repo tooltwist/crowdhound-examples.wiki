@@ -20,9 +20,9 @@ You will need to have these directories: `~/Configs`, `~/Configs-special` and `/
         $ git clone http://public@configs.tooltwist.com/r/ttutil.git
         [password is 'public']
 
-  Then add this to ~/.bash_rc:
+  Then add this to ~/.bash_profile:
 
-        PATH=$PATH:/Development/ttutil
+        export PATH=$PATH:/Development/ttutil
 
   Open a new tab in Terminal and try `ttutil-hello` again.
 
