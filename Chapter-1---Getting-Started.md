@@ -17,7 +17,8 @@ You will need to have these directories: `~/Configs`, `~/Configs-special` and `/
   Run the command `ttutil-hello`. If it does not exist, you will need to install the ToolTwist utilities.
 
         $ cd /Development
-        $ git clone http://admin@configs.tooltwist.com/r/ttutil.git
+        $ git clone http://public@configs.tooltwist.com/r/ttutil.git
+        [password is 'public']
 
   Then add this to ~/.bash_rc:
 
