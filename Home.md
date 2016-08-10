@@ -2,9 +2,10 @@ Welcome to the crowdhound-examples wiki!
 
 
 
-Tutorial
+# Examples / Walkthrough
 
-[[Chapter 1 - Prerequisites]]  
-[[Chapter 2 - Getting Started]]  
-
-Chapter 2 - 
+[[Chapter 1: Prerequisites]]  
+[[Chapter 2: Installation]]  
+[[Chapter 3: Getting Started]]  
+[[Chapter 4: A bit of theory]]  
+[[Chapter 5: Adding Comments to a Page]]  
