@@ -7,7 +7,7 @@
   If you get a message `Cannot connect to the Docker daemon. Is the docker daemon running on this host?` you might need to start _KiteMatic_, and start a Terminal using _Docker Quickstart Terminal_. If you don't have Kitematic installed, you can get it in Docker Toolbox from [here](https://www.docker.com/products/docker-toolbox).
 
 
-1. Check you have the standard directories on your machine
+1. Check you have the standard directories
 You will need to have these directories: `~/Configs`, `~/Configs-special` and `/Development`. If required, you can create these directories with these commands:
 
         $ mkdir -p ~/Configs; mkdir -p ~/Configs-special
@@ -25,6 +25,10 @@ You will need to have these directories: `~/Configs`, `~/Configs-special` and `/
         export PATH=$PATH:/Development/ttutil
 
   Open a new tab in Terminal and try `ttutil-hello` again.
+
+1. Check node and npm are installed
+If the command `npm` cannot be found, install Node from https://nodejs.org/en/download.
+
 
 1. Download crowdhound-examples configuration.
 
