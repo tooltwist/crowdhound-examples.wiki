@@ -17,10 +17,10 @@ Welcome to the crowdhound-examples wiki!
 
 In this section we take a simple HTML page and add a Crowd Hound comments section. 
 
-[[3.1: Read-only comments]]  
-[[3.2: Anchors]]  
-[[3.3: Editable comments]]  
-[[3.4: Dynamic Anchors]]  
+[[4.1: Read-only comments]]  
+[[4.2: Anchors]]  
+[[4.3: Editable comments]]  
+[[4.4: Dynamic Anchors]]  
 
 _Exercise: Add an editable comments section to snailadvisor.com, to the pages for Giant African snails, Garden snails and Slugs._
 
