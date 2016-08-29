@@ -23,9 +23,7 @@ In this section we take a simple HTML page and add a Crowd Hound comments sectio
 [[3.1: Read-only comments]]  
 [[3.2: Anchors]]  
 [[3.3: Editable comments]]  
-[[3.4: Dynamic Anchor - article 10922]]  
-[[3.5: Dynamic Anchor - article 10943]]  
-[[3.6: Dynamic Anchor - article 10988]]  
+[[3.4: Dynamic Anchors]]  
 
 Exercise: Add an editable comments section to snailadvisor.com, to the pages for Giant African snails, Garden snails and Slugs.
 
