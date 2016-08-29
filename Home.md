@@ -22,27 +22,14 @@ In this section we take a simple HTML page and add a Crowd Hound comments sectio
 
 [[3.1: Read-only comments]]  
 [[3.2: Anchors]]  
-[[3.2: Editable comments]]  
-[[3.2: Dynamic Anchor - article 10922]]  
-[[3.2: Dynamic Anchor - article 10943]]  
-[[3.2: Dynamic Anchor - article 10988]]  
+[[3.3: Editable comments]]  
+[[3.4: Dynamic Anchor - article 10922]]  
+[[3.5: Dynamic Anchor - article 10943]]  
+[[3.6: Dynamic Anchor - article 10988]]  
 
 Exercise: Add an editable comments section to snailadvisor.com, to the pages for Giant African snails, Garden snails and Slugs.
 
-## Chapter 4 - Advanced Comments
-
-In this section we add HTML, images, and nested replies to our comments section. 
-
-[[3.2: Nested comments]]  
-[[3.2: HTML comments]]  
-[[3.2: Froala + Images]]  
-[[3.2: Uploading images]]   (not yet)  
-[[3.2: Editing with Markdown]]  
-[[3.2: Editing with CKEdit]]   (not yet)  
-
-Exercise: Add nested HTML comments and images to the pages for Giant African snails, Garden snails and Slugs.
-
-## Chapter 5 - Behind the scenes
+## Chapter 4 - A bit of theory
 
 (This section is not ready yet)
 
@@ -54,6 +41,19 @@ Hiding elements
 Custom ??? 
 Anchors ??? 
 Page ??? 
+
+## Chapter 5 - Advanced Comments
+
+In this section we add HTML, images, and nested replies to our comments section. 
+
+[[5.1: Nested comments]]  
+[[5.2: HTML comments]]  
+[[5.3: Froala + Images]]  
+[[5.4: Uploading images]]   (not yet)  
+[[5.5: Editing with Markdown]]  
+[[5.6: Editing with CKEdit]]   (not yet)  
+
+Exercise: Add nested HTML comments and images to the pages for Giant African snails, Garden snails and Slugs.
 
 
 Chapter 6 - Cooking
