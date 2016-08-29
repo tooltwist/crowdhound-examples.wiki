@@ -6,9 +6,6 @@ Welcome to the crowdhound-examples wiki!
 
 [[1.1: Prerequisites]]  
 [[1.2: Installation]]  
-[[Chapter 3: Getting Started]]  
-[[Chapter 4: A bit of theory]]  
-[[Chapter 5: Adding Comments to a Page]]  
 
 ## Chapter 2 - Your First Crowdhound Page
 
@@ -25,7 +22,7 @@ In this section we take a simple HTML page and add a Crowd Hound comments sectio
 [[3.3: Editable comments]]  
 [[3.4: Dynamic Anchors]]  
 
-Exercise: Add an editable comments section to snailadvisor.com, to the pages for Giant African snails, Garden snails and Slugs.
+_Exercise: Add an editable comments section to snailadvisor.com, to the pages for Giant African snails, Garden snails and Slugs._
 
 ## Chapter 4 - A bit of theory
 
@@ -51,7 +48,7 @@ In this section we add HTML, images, and nested replies to our comments section.
 [[5.5: Editing with Markdown]]  
 [[5.6: Editing with CKEdit]]   (not yet)  
 
-Exercise: Add nested HTML comments and images to the pages for Giant African snails, Garden snails and Slugs.
+_Exercise: Add nested HTML comments and images to the pages for Giant African snails, Garden snails and Slugs._
 
 
 ## Chapter 6 - Cooking
@@ -74,7 +71,7 @@ Standard Cookers
 [[7.4: Hooks]]  
 [[7.5: Mixed Content (HTML + Markdown)]]  
 
-**Exercise:** implement the forum for the snailadvisor.com forum page.
+_Exercise: implement the forum for the snailadvisor.com forum page._
 
 ## Chapter 8 - Votes, Page Views and Notifications
 
@@ -105,24 +102,4 @@ Live chat (not yet)
 ## Chapter 12 - Search
 
 ## Chapter 13 - Advanced: Tenant Plugin
-
-
-
-
-
-
-
-
-
-
-
-Blogs
-
-Messaging
-
-Calendars and Events
-
-Custom Templates
-
-Cookers
 
