@@ -54,19 +54,19 @@ In this section we add HTML, images, and nested replies to our comments section.
 Exercise: Add nested HTML comments and images to the pages for Giant African snails, Garden snails and Slugs.
 
 
-Chapter 6 - Cooking
+## Chapter 6 - Cooking
 
-(This section is not ready yet)
-Standard Cookers 
-Images 
-Selecting Elements 
-Comments ??? 
-Wrapper ??? 
-Standard Cookers 
-Standard Cookers 
+(This section is not ready yet)  
+Standard Cookers  
+Images  
+Selecting Elements  
+Comments ???  
+Wrapper ???  
+Standard Cookers  
+Standard Cookers  
 
 
-Chapter 7 - Forum
+## Chapter 7 - Forum
 
 [[7.1: Responsive Page with sidebar]]  
 [[7.2: Small Forum]]  
@@ -74,9 +74,9 @@ Chapter 7 - Forum
 [[7.4: Hooks]]  
 [[7.5: Mixed Content (HTML + Markdown)]]  
 
-Exercise: implement the forum for the snailadvisor.com forum page.
+**Exercise:** implement the forum for the snailadvisor.com forum page.
 
-Chapter 8 - Votes, Page Views and Notifications
+## Chapter 8 - Votes, Page Views and Notifications
 
 Likes (not ready yet) 
 Likes / Dislikes (not ready yet) 
