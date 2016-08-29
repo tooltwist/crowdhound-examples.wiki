@@ -12,19 +12,7 @@ Welcome to the crowdhound-examples wiki!
 [[2.1: Responsive HTML page]]  
 [[2.2: Minimal Crowd Hound]]  
 
-
-## Chapter 3 - Comments
-
-In this section we take a simple HTML page and add a Crowd Hound comments section. 
-
-[[4.1: Read-only comments]]  
-[[4.2: Anchors]]  
-[[4.3: Editable comments]]  
-[[4.4: Dynamic Anchors]]  
-
-_Exercise: Add an editable comments section to snailadvisor.com, to the pages for Giant African snails, Garden snails and Slugs._
-
-## Chapter 4 - A bit of theory
+## Chapter 3 - A bit of theory
 
 (This section is not ready yet)  
 
@@ -36,6 +24,18 @@ Hiding elements
 Custom ???  
 Anchors ???  
 Page ???  
+
+## Chapter 4 - Comments
+
+In this section we take a simple HTML page and add a Crowd Hound comments section. 
+
+[[4.1: Read-only comments]]  
+[[4.2: Anchors]]  
+[[4.3: Editable comments]]  
+[[4.4: Dynamic Anchors]]  
+
+_Exercise: Add an editable comments section to snailadvisor.com, to the pages for Giant African snails, Garden snails and Slugs._
+
 
 ## Chapter 5 - Advanced Comments
 
