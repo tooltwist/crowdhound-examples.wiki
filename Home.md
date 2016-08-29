@@ -26,16 +26,16 @@ _Exercise: Add an editable comments section to snailadvisor.com, to the pages fo
 
 ## Chapter 4 - A bit of theory
 
-(This section is not ready yet)
+(This section is not ready yet)  
 
-Threads and Elements 
-Debugging 
-Templates 
-Themes 
-Hiding elements 
-Custom ??? 
-Anchors ??? 
-Page ??? 
+Threads and Elements  
+Debugging  
+Templates  
+Themes  
+Hiding elements  
+Custom ???  
+Anchors ???  
+Page ???  
 
 ## Chapter 5 - Advanced Comments
 
@@ -75,26 +75,26 @@ _Exercise: implement the forum for the snailadvisor.com forum page._
 
 ## Chapter 8 - Votes, Page Views and Notifications
 
-Likes (not ready yet) 
-Likes / Dislikes (not ready yet) 
-Percentages (not ready yet) 
-Star ratings (not ready yet) 
-Aggregated scares (not ready yet) 
-Page Views (broken) 
-Notifications (not ready yet) 
+Likes (not ready yet)  
+Likes / Dislikes (not ready yet)  
+Percentages (not ready yet)  
+Star ratings (not ready yet)  
+Aggregated scares (not ready yet)  
+Page Views (broken)  
+Notifications (not ready yet)  
 
 
 ## Chapter 9 - Blog
 
-Simple Blog (not ready yet) 
-Fancy Blog (not ready yet) 
+Simple Blog (not ready yet)  
+Fancy Blog (not ready yet)  
 
 
 ## Chapter 10 - Chat and Messaging
 
-Two-person chat (not yet) 
-Multi-person chat (not yet) 
-Live chat (not yet) 
+Two-person chat (not yet)  
+Multi-person chat (not yet)  
+Live chat (not yet)  
 
 
 ## Chapter 11 - Calendars and Events
