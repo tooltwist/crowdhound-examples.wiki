@@ -16,7 +16,7 @@ Welcome to the crowdhound-examples wiki!
 
 (This section is not ready yet)  
 
-[[3.1: Threads and Elements]]  
+[[3.1: Core Concepts and Terminology]]  
 [[3.2: Select, Cook, Render]]  
 Templates  
 Themes  
