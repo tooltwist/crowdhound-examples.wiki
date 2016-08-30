@@ -16,10 +16,11 @@ Welcome to the crowdhound-examples wiki!
 
 (This section is not ready yet)  
 
-Threads and Elements  
-Debugging  
+[[3.1: Threads and Elements]]  
+[[3.2: Select, Cook, Render]]  
 Templates  
 Themes  
+Debugging  
 Hiding elements  
 Custom ???  
 Anchors ???  
