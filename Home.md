@@ -100,7 +100,9 @@ Live chat (not yet)
 
 ## Chapter 11 - Calendars and Events
 
-## Chapter 12 - Search
+## Chapter 12 - ACLs (Access Control Lists)
 
-## Chapter 13 - Advanced: Tenant Plugin
+## Chapter 13 - Search
+
+## Chapter 14 - Advanced: Tenant Plugin
 
