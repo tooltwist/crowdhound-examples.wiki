@@ -50,6 +50,8 @@ _Exercise: Add nested HTML comments and images to the pages for Giant African sn
 [[6.4: Rendering]]  
 [[6.5: Custom Templates]]  
 
+_Exercise:_  
+Convert your comments section on snailadvisor.com to use a custom template, with the label 'Your snail comment' placed before each comment._
 
 ## Chapter 7 - Forum
 
