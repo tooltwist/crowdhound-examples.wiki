@@ -18,6 +18,10 @@ Welcome to the crowdhound-examples wiki!
 
 [[3.1: Core Concepts and Terminology]]  
 [[3.2: Select, Cook, Render]]  
+[[3.2: Selecting]]  
+[[3.3: Cooking]]  
+[[3.4: Rendering]]  
+
 Templates  
 Themes  
 Debugging  
