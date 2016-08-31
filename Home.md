@@ -14,14 +14,7 @@ Welcome to the crowdhound-examples wiki!
 
 ## Chapter 3 - A bit of theory
 
-(This section is not ready yet)  
-
 [[3.1: Core Concepts and Terminology]]  
-[[3.2: Selecting]]  
-[[3.3: Cooking]]  
-[[3.4: Rendering]]  
-[[3.5: Custom Templates]]  
-[[3.6: Debugging]]  
 
 ## Chapter 4 - Comments
 
@@ -49,16 +42,13 @@ In this section we add HTML, images, and nested replies to our comments section.
 _Exercise: Add nested HTML comments and images to the pages for Giant African snails, Garden snails and Slugs._
 
 
-## Chapter 6 - Cooking
+## Chapter 6 - A bit more theory
 
-(This section is not ready yet)  
-Standard Cookers  
-Images  
-Selecting Elements  
-Comments ???  
-Wrapper ???  
-Standard Cookers  
-Standard Cookers  
+[[6.1: Debugging]]  
+[[6.2: Selecting]]  
+[[6.3: Cooking]]  
+[[6.4: Rendering]]  
+[[6.5: Custom Templates]]  
 
 
 ## Chapter 7 - Forum
