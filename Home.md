@@ -25,7 +25,7 @@ In this section we take a simple HTML page and add a Crowd Hound comments sectio
 [[4.3: Editable comments]]  
 [[4.4: Dynamic Anchors]]  
 
-_Exercise:_
+_Exercise:_  
 _Add an editable comments section to snailadvisor.com, to the pages for Giant African snails, Garden snails and Slugs._
 
 
@@ -40,7 +40,7 @@ In this section we add HTML, images, and nested replies to our comments section.
 [[5.5: Editing with Markdown]]  
 [[5.6: Editing with CKEdit]]   (not yet)  
 
-_Exercise:_
+_Exercise:_  
 _Add nested HTML comments and images to the pages for Giant African snails, Garden snails and Slugs._
 
 
@@ -63,7 +63,7 @@ _Convert your comments section on snailadvisor.com to use a custom template, wit
 [[7.4: Hooks]]  
 [[7.5: Mixed Content (HTML + Markdown)]]  
 
-_Exercise:_
+_Exercise:_  
 _Implement the forum for the snailadvisor.com forum page._
 
 ## Chapter 8 - Votes, Page Views and Notifications
