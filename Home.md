@@ -20,14 +20,8 @@ Welcome to the crowdhound-examples wiki!
 [[3.2: Selecting]]  
 [[3.3: Cooking]]  
 [[3.4: Rendering]]  
-
-Templates  
-Themes  
-Debugging  
-Hiding elements  
-Custom ???  
-Anchors ???  
-Page ???  
+[[3.5: Custom Templates]]  
+[[3.6: Debugging]]  
 
 ## Chapter 4 - Comments
 
