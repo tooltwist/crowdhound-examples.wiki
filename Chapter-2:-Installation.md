@@ -20,6 +20,6 @@ The tutorial examples and other files will need to be placed on your local machi
 
 A zip file containing the tutorial material can be downloaded from [here](https://crowdhound.github.io/examples/crowdhound-tutorial.zip).
 
-
+If you are currently viewing this file on the web, double click on the file examples/index.html. The url will then be `file://...../examples/index.html`. When the index is opened from disk all the links will display the pages you'll be modifying on your machine.
 
 
