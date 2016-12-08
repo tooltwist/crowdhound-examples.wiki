@@ -1,13 +1,17 @@
 ## Tools
 Before starting this tutorial, have the following open source tools installed on your machine:
 
-* The [Atom](https://atom.io/) text editor. You will also want to install the plugins [open-in-browser](https://atom.io/packages/open-in-browser), [auto-indent](https://atom.io/packages/auto-indent) and [livereload](https://atom.io/packages/livereload).
+1. The [Atom](https://atom.io/) text editor. You will also want to install the plugins
 
-* [Node.js](https://nodejs.org/), the Javascript runtime.
+    - [open-in-browser](https://atom.io/packages/open-in-browser)
+    - [auto-indent](https://atom.io/packages/auto-indent)
+    * [livereload](https://atom.io/packages/livereload).
 
-* [Chrome](https://www.google.com/chrome/browser/desktop/) browser.
+1. [Node.js](https://nodejs.org/), the Javascript runtime.
 
-* [Github Desktop](https://desktop.github.com/), for version control, collaboration, and publishing static sites.
+1. [Chrome](https://www.google.com/chrome/browser/desktop/) browser.
+
+1. [Github Desktop](https://desktop.github.com/), for version control, collaboration, and publishing static sites.
 
 
 ## The tutorial
