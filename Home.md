@@ -1,6 +1,6 @@
 Welcome to the crowdhound-examples wiki!
 
-
+[[An example page]]  
 
 # Examples / Walkthrough
 
